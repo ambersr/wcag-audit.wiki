@@ -58,21 +58,60 @@ Het gebruik van alleen toegestane ARIA-kenmerken zorgt ervoor dat screenreader g
 
 - **_[role]-waarden zijn geldig_**
 
+Geldige [role]-waarden zijn belangrijk zodat screenreaders de juiste functie en betekenis van een element kunnen achterhalen.
 
+- **_Document bevat een <title>-element_**
 
-- Document bevat een <title>-element
-- <html>-element bevat een [lang]-kenmerk
+Een document moet een <title>-element bevatten omdat het een eerste beschrijving geeft van de inhoud van de pagina, waardoor gebruikers snel kunnen begrijpen waar de pagina over gaat en gemakkelijker kunnen navigeren tussen verschillende pagina's.
+
+- **_<html>-element bevat een [lang]-kenmerk_**
+
+Het <html>-element moet een [lang]-kenmerk bevatten zodat screenreaders de juiste taalinstellingen kunnen toepassen.
+
 - <html>-element bevat een geldige waarde voor het [lang]-kenmerk
-- Links zijn te onderscheiden zonder afhankelijk te zijn van kleur.
-- Lijsten bevatten alleen <li>-elementen en elementen voor scriptondersteuning (<script> en <template>).
-- Lijstitems li zijn geplaatst tussen bovenliggende ul, ol of menu-elementen
-- Geen element dat een [tabindex]-waarde heeft die groter is dan 0
-- Tikdoelen zijn groot genoeg en hebben voldoende lege ruimte.
-- [lang]-kenmerken bevatten een geldige waarde
-- Links voor overslaan zijn focusbaar.
-- Gebruikt ARIA-rollen alleen voor compatibele elementen
-- Er worden geen beëindigde ARIA-rollen gebruikt
-- Afbeeldingselementen hebben geen [alt]-kenmerken die overbodige tekst bevatten.
+
+Het <html>-element moet een geldige [lang]-kenmerk bevatten zodat screenreaders de juiste taalinstellingen kunnen toepassen.
+
+- **_Links zijn te onderscheiden zonder afhankelijk te zijn van kleur._**
+
+Links moeten te onderscheiden zijn zonder afhankelijkheid van kleur om ervoor te zorgen dat alle gebruikers, inclusief die met kleurenblindheid of andere visuele beperkingen, de links kunnen herkennen en navigeren.
+
+- **_Lijsten bevatten alleen <li>-elementen en elementen voor scriptondersteuning (<script> en <template>)._**
+
+Lijsten moeten alleen <li>-elementen en elementen voor scriptondersteuning bevatten om de semantische structuur van de HTML te behouden, wat helpt voor screenreaders.
+
+- **_Lijstitems li zijn geplaatst tussen bovenliggende ul, ol of menu-elementen_**
+
+Dit is belangrijk voor een semantische structuur opbouw. En op deze manier is de website gebruikers van een screenreader toegankelijk.
+
+- **_Geen element dat een [tabindex]-waarde heeft die groter is dan 0_**
+
+Elementen met een [tabindex]-waarde groter dan 0 kunnen de natuurlijke tabvolgorde van een pagina verstoren, wat verwarrend kan zijn voor gebruikers van een screenreader.
+
+- **_Tikdoelen zijn groot genoeg en hebben voldoende lege ruimte._**
+
+Tikdoelen moeten groot genoeg zijn en voldoende lege ruimte hebben om te voorkomen dat gebruikers per ongeluk op de verkeerde elementen klikken.
+
+- **_[lang]-kenmerken bevatten een geldige waarde_**
+
+Het [lang]-kenmerk moet een geldige waarde bevatten om ervoor te zorgen dat screenreaders de inhoud goed begrijpen en voorlezen in de juiste taal. 
+
+- **_Links voor overslaan zijn focusbaar._**
+
+Links voor overslaan moeten focusbaar zijn zodat gebruikers met toetsenbordnavigatie of een screenreader, snel naar belangrijke inhoud kunnen springen en onnodige navigatie kunnen vermijden.
+
+- **_Gebruikt ARIA-rollen alleen voor compatibele elementen_**
+
+ARIA-rollen moeten alleen worden gebruikt voor compatibele elementen om ervoor te zorgen dat screenreaders de juiste functionaliteit en semantiek begrijpen.
+
+- **_Er worden geen beëindigde ARIA-rollen gebruikt_**
+
+Het gebruik van beëindigde ARIA-rollen moet worden vermeden omdat deze niet langer worden ondersteund en kunnen leiden tot verwarring of inconsistentie in de gebruikerservaring met screenreaders.
+
+- **_Afbeeldingselementen hebben geen [alt]-kenmerken die overbodige tekst bevatten._**
+
+Afbeeldingselementen moeten geen [alt]-kenmerken met overbodige tekst bevatten om ervoor te zorgen dat gebruikers met screenreaders niet worden overweldigd door onnodige informatie.
+
 
 Problemen:
 - De contrastverhouding van achtergrond- en voorgrondkleuren is niet voldoende.
