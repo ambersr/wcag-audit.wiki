@@ -76,9 +76,9 @@ Het <html>-element moet een geldige [lang]-kenmerk bevatten zodat screenreaders 
 
 Links moeten te onderscheiden zijn zonder afhankelijkheid van kleur om ervoor te zorgen dat alle gebruikers, inclusief die met kleurenblindheid of andere visuele beperkingen, de links kunnen herkennen en navigeren.
 
-- **_Lijsten bevatten alleen <li>-elementen en elementen voor scriptondersteuning (<script> en <template>)._**
+- **_Lijsten bevatten alleen li-elementen en elementen voor scriptondersteuning (script en template)._**
 
-Lijsten moeten alleen <li>-elementen en elementen voor scriptondersteuning bevatten om de semantische structuur van de HTML te behouden, wat helpt voor screenreaders.
+Lijsten moeten alleen li-elementen en elementen voor scriptondersteuning bevatten om de semantische structuur van de HTML te behouden, wat helpt voor screenreaders.
 
 - **_Lijstitems li zijn geplaatst tussen bovenliggende ul, ol of menu-elementen_**
 
@@ -131,7 +131,7 @@ Linktekst en alternatieve tekst voor afbeeldingen moeten indien gebruikt als lin
 - Mag geen display: none or aria-hidden="true" bevatten.
 - Vermijd de volgende Javascript events: onmouseover(), mouseover(), hover(), onmouseout(), mouseout(). Vervang deze met: onfocus(), focus(), onblur(), or blur()
 
-
+<br>
 - Kopelementen worden niet weergegeven in aflopende volgorde. (Belangrijk voor een semantisch structuur).
 <img width="473" alt="image" src="https://github.com/user-attachments/assets/f4b7b317-8df7-44f3-9bf2-1381e642017c">
 
@@ -191,6 +191,8 @@ De website bestaat uit een head en een body. Maar over het algemeen zie ik verde
 - Heading structuur
 
 Er is H1 element te vinden op elke pagina. Verder is me wel opgevallen dat heading elementen door elkaar gebruikt worden. Dit is voor het lezen met een screenreader wel moeilijk leesbaar.
+
+<img width="322" alt="image" src="https://github.com/user-attachments/assets/3b92d237-6738-42c7-9b05-6aa8c9f17332">
 
 - Alt teksten
 
