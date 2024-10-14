@@ -6,7 +6,7 @@ De website die ik ga testen is de website van mijn werk: PurpleBird.
 
 Linkje naar de website: https://purplebird.nl/
 
-## Lighthousetest
+## Lighthouse test
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/f2fafa2c-1761-406b-a094-b9e5df63565b">
 
@@ -113,14 +113,88 @@ Het gebruik van beëindigde ARIA-rollen moet worden vermeden omdat deze niet lan
 Afbeeldingselementen moeten geen [alt]-kenmerken met overbodige tekst bevatten om ervoor te zorgen dat gebruikers met screenreaders niet worden overweldigd door onnodige informatie.
 
 
-Problemen:
-- De contrastverhouding van achtergrond- en voorgrondkleuren is niet voldoende.
+### Problemen:
+- De contrastverhouding van achtergrond- en voorgrond kleuren is niet voldoende.
 <img width="292" alt="image" src="https://github.com/user-attachments/assets/00997caf-8f44-4887-a145-8b7ec5bd9bb9">
+
+Hoe kan je dit oplossen?
+
+Met een color contrast analyzer kan je testen of de kleur contractverhouding van achtergrond en voorgrond kleuren voldoende is. Het is dan belangrijk dat de kleurcontrast voor kleine tekst ten minste 4.5:1 is en voor grote tekst 3:1.
 
 - Links hebben geen herkenbare naam.
 <img width="390" alt="image" src="https://github.com/user-attachments/assets/decdc63b-59b2-4ce0-9d31-6d87ccb4abb1">
 
+Hoe kan je dit oplossen?
+
+Linktekst en alternatieve tekst voor afbeeldingen moeten indien gebruikt als links, herkenbaar zijn voor een sreenreader. Ze mogen geen dubbel label hebben en moeten focusbaar zijn. 
+
+- Mag geen display: none or aria-hidden="true" bevatten.
+- Vermijd de volgende Javascript events: onmouseover(), mouseover(), hover(), onmouseout(), mouseout(). Vervang deze met: onfocus(), focus(), onblur(), or blur()
+
+
 - Kopelementen worden niet weergegeven in aflopende volgorde. (Belangrijk voor een semantisch structuur).
 <img width="473" alt="image" src="https://github.com/user-attachments/assets/f4b7b317-8df7-44f3-9bf2-1381e642017c">
 
+Hoe kan je dit oplossen?
+
+Zorg ervoor dat de koppen in een logische volgorde staan. Controleer bijvoorbeeld of alle kopjes zijn gemarkeerd met de elementen h1 tot en met h6 en of deze hiërarchisch zijn geordend
+
+## Handmatige tests
+In een Lighthouse test is niet voldoende om de toegankelijkheid van je website te testen. In de lighthouse staan een aantal handmatige tests aangegeven en ook via de The A11Y Project staat een lijst met handmatige tests.
+
+### Keyboard test
+
+Een keyboard test is belangrijk voor de toegankelijkheid van een website. Het zorgt ervoor dat mensen mensen met een beperking de site volledig kunnen navigeren met alleen hun toetsenbord of screenreader.
+
+Mijn bevindingen:
+- Er is een skiplink, op deze manier kan je de navigatie menu bovenaan de pagina ontlopen.
+- Interactieve elementen zoals knoppen, links en formulieren zijn bereikbaar via de tab.
+- Het mega menu is ook te navigeren via het keyboard.
+
+### Screenreader test
+Een goede screen reader test helpt controleren of alle elementen correct worden voorgelezen, zoals knoppen, afbeeldingen (met alt-tekst), koppen, links en formulieren. Dit verbetert de toegankelijkheid en zorgt ervoor dat iedereen, ongeacht visuele beperkingen, de website goed kan gebruiken en begrijpen.
+
+Mijn bevindingen:
+
+- Aria-labels
+
+De meeste elementen bevatten een aria-label. Bijvoorbeeld bij een star rating bevat het aria-label: 'waardering 4.4 van 5.0'. Op deze manier worden de afbeeldingen een goede functionele manier uitgelegd.
+
+<img width="290" alt="image" src="https://github.com/user-attachments/assets/f983de09-4c5e-469e-8c3c-526bcd803732">
+
+- Controls labels
+
+Er wordt gebruik gemaakt van aria labels. Zoals in de navigatie krijgt het element de 'label: menu'.
+
+<img width="403" alt="image" src="https://github.com/user-attachments/assets/59515142-2021-46e7-9be5-3f8eaf7ba508">
+
+- Controls role
+
+Ook wordt er gebruik gemaakt van aria roles. Hiermee wordt er aangegeven om wat voor element het gaat.
+
+<img width="389" alt="image" src="https://github.com/user-attachments/assets/1f3ddeee-9b11-4925-b918-aacf3a3f19dc">
+
+- Elementen hiden met aria-hidden="true
+
+Een aantal elementen bevatten een aria-hidden: true. Bijvoorbeeld in de sub navigatie heeft een icon deze code gekregen.
+
+<img width="346" alt="image" src="https://github.com/user-attachments/assets/f24d6f7a-51c7-4991-9a80-9b591ac1e60e">
+
+### Landmarks, headings & interactive elementen
+
+- Landmarks
+
+De website bestaat uit een head en een body. Maar over het algemeen zie ik verder voornamelijk heel veel divs en sections met een class. Belangrijke elementen zoals een navigatie menu of een footer hebben geen semantische elementen.
+
+<img width="540" alt="image" src="https://github.com/user-attachments/assets/d43d9033-32a3-4173-8798-468d859dad11">
+
+- Heading structuur
+
+Er is H1 element te vinden op elke pagina. Verder is me wel opgevallen dat heading elementen door elkaar gebruikt worden. Dit is voor het lezen met een screenreader wel moeilijk leesbaar.
+
+- Alt teksten
+
+Wat me opvalt is dat de meeste afbeeldingen als achtergrond afbeelding zijn ingeladen. Ik zie daarom geen alt teksten bij de meeste afbeeldingen. De afbeeldingen die los zijn ingeladen hebben vaak wel een alt tekst (zie afbeelding).
+
+<img width="469" alt="image" src="https://github.com/user-attachments/assets/50544310-5d59-4782-b4d9-a0622f77d454">
 
