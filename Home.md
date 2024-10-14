@@ -10,8 +10,7 @@ Linkje naar de website: https://purplebird.nl/
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/f2fafa2c-1761-406b-a094-b9e5df63565b">
 
-### Geconstateerd
-Geslaagde controles:
+### Geslaagde controles:
 - **_[aria-*]-kenmerken komen overeen met hun rollen_**
 
 Elk ARIA-kenmerk kan alleen worden gebruikt met bepaalde rollen. Als je het op de verkeerde manier toepast, werkt het niet zoals bedoeld.
