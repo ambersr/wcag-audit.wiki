@@ -1,6 +1,6 @@
 # Bevindingen toegankelijkheidstest
 
-Tijdens deze opdracht gaan we onze bezighouden met de toegankelijkheid van een website. Ik ga verschillende tests uitvoeren zodat de website toegankelijk is voor iedereen. De volgende tests ga ik uitvoeren: Lighthousetest en met de hand. Mijn bevindingen ga ik op deze pagina uitwerken.
+Tijdens deze opdracht gaan we onze bezighouden met de toegankelijkheid van een website. Ik ga verschillende tests uitvoeren zodat de website toegankelijk is voor iedereen. De volgende tests ga ik uitvoeren: Lighthousetest en met de hand testen. Mijn bevindingen ga ik op deze pagina uitwerken.
 
 De website die ik ga testen is de website van mijn werk: PurpleBird. 
 
