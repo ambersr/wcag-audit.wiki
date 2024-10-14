@@ -12,11 +12,26 @@ Linkje naar de website: https://purplebird.nl/
 
 ### Geconstateerd
 Geslaagde controles:
-- [aria-*]-kenmerken komen overeen met hun rollen
-- [aria-hidden="true"] is niet aanwezig in het document <body>
-- [role]-elementen bevatten alle vereiste [aria-*]-kenmerken
-- [aria-*]-kenmerken bevatten geldige waarden
-- [aria-*]-kenmerken zijn geldig en niet verkeerd gespeld
+- **_[aria-*]-kenmerken komen overeen met hun rollen_**
+
+Elk ARIA-kenmerk kan alleen worden gebruikt met bepaalde rollen. Als je het op de verkeerde manier toepast, werkt het niet zoals bedoeld.
+
+- **_[aria-hidden="true"] is niet aanwezig in het document <body>_**
+
+Dit is handig voor screenreaders. Als er geen [aria-hidden="true"] in het document staat dan is de pagina moeilijk leesbaar met een screenreader.
+
+- **_[role]-elementen bevatten alle vereiste [aria-*]-kenmerken_**
+
+De [aria-*]-kenmerken worden gebruikt om extra informatie te geven over een element. Als dit ontbreekt, kunnen gebruikers met een beperking de website moeilijk lezen en gebruiken.
+
+- **_[aria-*]-kenmerken bevatten geldige waarden_**
+
+
+
+- **_[aria-*]-kenmerken zijn geldig en niet verkeerd gespeld**
+
+
+
 - Knoppen hebben een toegankelijke naam
 - Afbeeldingselementen bevatten [alt]-kenmerken
 - [user-scalable="no"] wordt niet gebruikt in het <meta name="viewport">-element en het [maximum-scale]-kenmerk is niet minder dan 5.
@@ -29,7 +44,7 @@ Geslaagde controles:
 - <html>-element bevat een geldige waarde voor het [lang]-kenmerk
 - Links zijn te onderscheiden zonder afhankelijk te zijn van kleur.
 - Lijsten bevatten alleen <li>-elementen en elementen voor scriptondersteuning (<script> en <template>).
-- Lijstitems (<li>) zijn geplaatst tussen bovenliggende <ul>-, <ol>- of <menu>-elementen
+- Lijstitems li zijn geplaatst tussen bovenliggende ul, ol of menu-elementen
 - Geen element dat een [tabindex]-waarde heeft die groter is dan 0
 - Tikdoelen zijn groot genoeg en hebben voldoende lege ruimte.
 - [lang]-kenmerken bevatten een geldige waarde
