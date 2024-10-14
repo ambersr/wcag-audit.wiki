@@ -68,7 +68,7 @@ Een document moet een <title>-element bevatten omdat het een eerste beschrijving
 
 Het <html>-element moet een [lang]-kenmerk bevatten zodat screenreaders de juiste taalinstellingen kunnen toepassen.
 
-- <html>-element bevat een geldige waarde voor het [lang]-kenmerk
+- **_<html>-element bevat een geldige waarde voor het [lang]-kenmerk_**
 
 Het <html>-element moet een geldige [lang]-kenmerk bevatten zodat screenreaders de juiste taalinstellingen kunnen toepassen.
 
