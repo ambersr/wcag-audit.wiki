@@ -111,6 +111,7 @@ Het gebruik van beëindigde ARIA-rollen moet worden vermeden omdat deze niet lan
 
 Afbeeldingselementen moeten geen [alt]-kenmerken met overbodige tekst bevatten om ervoor te zorgen dat gebruikers met screenreaders niet worden overweldigd door onnodige informatie.
 
+***
 
 ### Problemen:
 - De contrastverhouding van achtergrond- en voorgrond kleuren is niet voldoende.
@@ -149,6 +150,8 @@ Mijn bevindingen:
 - Er is een skiplink, op deze manier kan je de navigatie menu bovenaan de pagina ontlopen.
 - Interactieve elementen zoals knoppen, links en formulieren zijn bereikbaar via de tab.
 - Het mega menu is ook te navigeren via het keyboard.
+
+***
 
 ### Screenreader test
 Een goede screen reader test helpt controleren of alle elementen correct worden voorgelezen, zoals knoppen, afbeeldingen (met alt-tekst), koppen, links en formulieren. Dit verbetert de toegankelijkheid en zorgt ervoor dat iedereen, ongeacht visuele beperkingen, de website goed kan gebruiken en begrijpen.
